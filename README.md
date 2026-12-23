@@ -11,8 +11,6 @@ This revision updates the title, citation details and explanatory wording,
 and adds a link to the extended Selberg interview. Mathematical statements
 and proof dependencies are unchanged; the existing Lean proofs are reused.
 See [the latest alignment review](Verification/manuscript-bibliography-update-2026-11-16.md).
-The earlier rebuild and comparator records are retained; no new compiler run
-was needed for this manuscript-only revision.
 
 This project formalizes Theorem 1 of Paul Pollack's supplied manuscript,
 **M(x) = o(x)**, following its smooth-number proof. The manuscript is preserved
@@ -91,17 +89,25 @@ lake env lean MainAudit.lean
 lake comparator --config comparator.json
 ```
 
-**Comparator passed** for `Daboussi.mobius_summatory_limit` (exit code 0).
-The [run log](Verification/comparator.log) records acceptance by Lean's
-default kernel. All 44 Lean files, the [Comparator configuration](comparator.json),
-the toolchain pin, the Lake file and the dependency manifest match the
-[recorded hashes](Verification/source-hashes.json). The metadata file
-`formalization.yaml` has since changed.
+**Sandboxed Comparator passed** for `Daboussi.mobius_summatory_limit` on
+[23 December 2026](https://github.com/twonth/daboussi-pnt-lean/actions/runs/51441098750)
+at [c64244a](https://github.com/twonth/daboussi-pnt-lean/commit/c64244aa03d64a9d2071cbe97dd33c5178010b21).
+The [Linux workflow](.github/workflows/comparator.yml) installed Bubblewrap
+on Ubuntu 22.04 and ran `lake comparator --config comparator.json` with
+Lean 4.35.0-rc3. Comparator built the challenge and solution separately from
+source, checked the statement and [permitted axioms](comparator.json), and
+replayed the proof with Lean's default kernel. See the
+[Comparator output](Verification/comparator-sandboxed.log).
 
-The Windows run compared [exports](Verification/export-hashes.json) with
-`--inadvisably-no-sandbox`. It checked the proof against the three standard
-axioms without isolating the build. For a sandboxed source check, run
-the command above on Linux with Bubblewrap installed.
+To repeat the check, run the last command above on Linux with Bubblewrap
+available, or select **Run workflow** on the
+[Actions page](https://github.com/twonth/daboussi-pnt-lean/actions/workflows/comparator.yml).
+
+The [earlier Windows run](Verification/comparator.log) compared
+[exports](Verification/export-hashes.json) with sandboxing disabled.
+All 44 Lean files still match the [original hashes](Verification/source-hashes.json).
+The Linux build required quoting the hyphenated package name in
+`lake-manifest.json`. All dependency revisions are unchanged.
 
 `verify-local.ps1` compiles every source module in dependency order against
 an existing pinned mathlib cache and saves logs in `Verification`. It audits

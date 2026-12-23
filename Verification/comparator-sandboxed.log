@@ -1,0 +1,249 @@
+GitHub Actions https://github.com/twonth/daboussi-pnt-lean/actions/runs/51441098750
+Revision c64244aa03d64a9d2071cbe97dd33c5178010b21
+Ubuntu 22.04 with Bubblewrap, Lean 4.35.0-rc3
+Comparator step output with runner prefixes and terminal colors removed
+
+$ lake comparator --config comparator.json
+Resolving dependencies
+Building Challenge
+⚠ [1656/1657] Built Challenge (1.4s)
+warning: Challenge.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Moebius` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Challenge.lean: imports `Mathlib.Topology.Instances.Real.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Challenge.lean:8:8: declaration uses `sorry`
+Build completed successfully (1657 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Daboussi.mobius_summatory_limit, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+⚠ [3538/3561] Built Daboussi.Definitions (2.7s)
+warning: Daboussi/Definitions.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Moebius` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/Definitions.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/Definitions.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/Definitions.lean: imports `Mathlib.Order.LiminfLimsup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3539/3580] Built Daboussi.TailKernels (3.4s)
+warning: Daboussi/TailKernels.lean: imports `Mathlib.Analysis.SpecialFunctions.ImproperIntegrals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/TailKernels.lean: imports `Mathlib.MeasureTheory.Integral.DominatedConvergence` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/TailKernels.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3554/3592] Built Daboussi.ExcessBootstrap (3.5s)
+warning: Daboussi/ExcessBootstrap.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/ExcessBootstrap.lean: imports `Mathlib.Topology.Algebra.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/ExcessBootstrap.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/ExcessBootstrap.lean:55:81: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Daboussi/ExcessBootstrap.lean:81:12: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Daboussi/ExcessBootstrap.lean:81:12: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3556/3592] Built Daboussi.Arithmetic (4.2s)
+warning: Daboussi/Arithmetic.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/Arithmetic.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Misc` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/Arithmetic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3557/3592] Built Daboussi.Basic (4.1s)
+warning: Daboussi/Basic.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/Basic.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/Basic.lean:93:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3558/3592] Built Daboussi.GeometricAveraging (4.6s)
+warning: Daboussi/GeometricAveraging.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/GeometricAveraging.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/GeometricAveraging.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/GeometricAveraging.lean:49:43: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Daboussi/GeometricAveraging.lean:49:43: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3559/3592] Built Daboussi.SmoothSupport (4.1s)
+warning: Daboussi/SmoothSupport.lean: imports `Mathlib.NumberTheory.SmoothNumbers` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3560/3592] Built Daboussi.MertensUpper (7.3s)
+warning: Daboussi/MertensUpper.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/MertensUpper.lean: imports `Mathlib.Analysis.SpecialFunctions.Stirling` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/MertensUpper.lean: imports `Mathlib.NumberTheory.Chebyshev` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/MertensUpper.lean: imports `Mathlib.NumberTheory.AbelSummation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/MertensUpper.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/MertensUpper.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/MertensUpper.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/MertensUpper.lean:169:31: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Daboussi/MertensUpper.lean:170:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Daboussi/MertensUpper.lean:208:35: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Daboussi/MertensUpper.lean:214:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Daboussi/MertensUpper.lean:223:49: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Daboussi/MertensUpper.lean:224:37: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Daboussi/MertensUpper.lean:229:37: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Daboussi/MertensUpper.lean:284:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Daboussi/MertensUpper.lean:284:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Daboussi/MertensUpper.lean:291:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Daboussi/MertensUpper.lean:291:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: Daboussi/MertensUpper.lean:556:0: 'AmicableMertens.sum_inv_prime_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Daboussi/MertensUpper.lean:557:0: 'PrimeGaps.abs_sum_vonMangoldt_div_sub_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3561/3592] Built Daboussi.SignedIntegral (4.4s)
+warning: Daboussi/SignedIntegral.lean: imports `Mathlib.NumberTheory.AbelSummation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/SignedIntegral.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/SignedIntegral.lean:47:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3562/3592] Built Daboussi.Steps (4.4s)
+warning: Daboussi/Steps.lean: imports `Mathlib.Algebra.BigOperators.Intervals` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [3563/3592] Built Daboussi.Balance (3.2s)
+⚠ [3564/3592] Built Daboussi.Limsup (3.4s)
+warning: Daboussi/Limsup.lean: imports `Mathlib.Topology.Order.LiminfLimsup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3565/3592] Built Daboussi.IntegralRegularity (4.1s)
+warning: Daboussi/IntegralRegularity.lean: imports `Mathlib.NumberTheory.AbelSummation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/IntegralRegularity.lean: imports `Mathlib.MeasureTheory.Function.LocallyIntegrable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3566/3592] Built Daboussi.MertensProduct (3.8s)
+warning: Daboussi/MertensProduct.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/MertensProduct.lean:12:60: This simp argument is unused:
+  Nat.lt_succ_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [smallPrimes, Nat.mem_primesLE, Nat.mem_primesBelow, and_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3567/3592] Built Daboussi.SmoothHarmonic (3.5s)
+warning: Daboussi/SmoothHarmonic.lean: imports `Mathlib.NumberTheory.EulerProduct.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3568/3592] Built Daboussi.SmoothConvolution (3.9s)
+warning: Daboussi/SmoothConvolution.lean: imports `Mathlib.Algebra.Order.Floor.Semifield` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/SmoothConvolution.lean:18:40: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Daboussi/SmoothConvolution.lean:26:40: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Daboussi/SmoothConvolution.lean:114:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [3569/3592] Built Daboussi.CoprimeCounting (3.6s)
+warning: Daboussi/CoprimeCounting.lean: imports `Mathlib.Data.Nat.Totient` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [3570/3592] Built Daboussi.BelowCutoff (3.9s)
+⚠ [3571/3592] Built Daboussi.SmallValues (4.2s)
+warning: Daboussi/SmallValues.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/SmallValues.lean:65:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3572/3592] Built Daboussi.SmoothMass (3.9s)
+warning: Daboussi/SmoothMass.lean: imports `Mathlib.MeasureTheory.Function.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3573/3592] Built Daboussi.SmoothLogarithms (4.3s)
+warning: Daboussi/SmoothLogarithms.lean:29:39: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Daboussi/SmoothLogarithms.lean:35:39: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [3574/3592] Built Daboussi.FloorBands (4.5s)
+warning: Daboussi/FloorBands.lean:20:6: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Daboussi/FloorBands.lean:32:6: Unused tactic linter: `push_cast at h` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Daboussi/FloorBands.lean:87:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [3575/3592] Built Daboussi.Reduction (3.7s)
+✔ [3576/3592] Built Daboussi.SmoothIntegrability (3.8s)
+⚠ [3577/3592] Built Daboussi.ExcessRecurrence (5.0s)
+warning: Daboussi/ExcessRecurrence.lean:88:42: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Daboussi/ExcessRecurrence.lean:95:110: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Daboussi/ExcessRecurrence.lean:88:42: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Daboussi/ExcessRecurrence.lean:95:110: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [3578/3592] Built Daboussi.BelowIntegral (4.5s)
+warning: Daboussi/BelowIntegral.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3579/3592] Built Daboussi.SmoothStepMass (4.2s)
+warning: Daboussi/SmoothStepMass.lean:46:29: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+⚠ [3580/3592] Built Daboussi.Blocks (4.9s)
+warning: Daboussi/Blocks.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [3581/3592] Built Daboussi.ExcessSupport (2.8s)
+⚠ [3582/3592] Built Daboussi.MertensCoefficient (4.9s)
+warning: Daboussi/MertensCoefficient.lean: imports `Mathlib.Data.Nat.Factorization.PrimePow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/MertensCoefficient.lean:25:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Daboussi/MertensCoefficient.lean:133:32: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Daboussi/MertensCoefficient.lean:135:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3583/3592] Built Daboussi.Comparison (3.7s)
+⚠ [3584/3592] Built Daboussi.ExcessScaling (2.9s)
+warning: Daboussi/ExcessScaling.lean: imports `Mathlib.MeasureTheory.Measure.Haar.NormedSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Daboussi/ExcessScaling.lean:38:38: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3585/3592] Built Daboussi.ExcessFubini (3.1s)
+warning: Daboussi/ExcessFubini.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [3586/3592] Built Daboussi.DeficitControl (2.0s)
+⚠ [3587/3592] Built Daboussi.ExcessMoment (2.4s)
+warning: Daboussi/ExcessMoment.lean:34:4: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integrable_finset_̵s̵S̲um
+warning: Daboussi/ExcessMoment.lean:44:56: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+
+Hint: Replace the deprecated name:
+  integral_finset_̵s̵S̲um
+✔ [3588/3592] Built Daboussi.ThreeRanges (5.0s)
+✔ [3589/3592] Built Daboussi.ExcessEstimate (2.3s)
+✔ [3590/3592] Built Daboussi.Fundamental (2.1s)
+✔ [3591/3592] Built Solution (2.1s)
+Build completed successfully (3592 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Daboussi.mobius_summatory_limit, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

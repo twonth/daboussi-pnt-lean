@@ -82,10 +82,11 @@ review:
   reviewers: ["OpenAI Codex"]
   notes: >-
     Local compiler checks and transitive axiom inspection cover all supporting
-    modules and the main theorem; see Verification and Audit.lean. The bundled
-    comparator accepted the exported solution, including statement comparison,
-    axiom checking, and kernel replay (exit code 0). Windows requires
-    its no-sandbox mode, so this is not an isolated adversarial build check.
+    modules and the main theorem. The sandboxed Linux source run at c64244a
+    passed statement comparison, axiom checking and Lean kernel replay.
+    See Verification/comparator-sandboxed.log and
+    https://github.com/twonth/daboussi-pnt-lean/actions/runs/51441098750.
+    The original Windows export run used no sandbox.
     No independent peer review or author endorsement is claimed.
 alignment:
   namespace: "Daboussi"
