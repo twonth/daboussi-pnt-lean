@@ -1,0 +1,34 @@
+name: Sandboxed Lean Comparator
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/comparator.yml'
+      - 'lake-manifest.json'
+
+permissions:
+  contents: read
+
+jobs:
+  comparator:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: "false"
+          build: "false"
+          use-mathlib-cache: "false"
+          use-github-cache: "false"
+      - name: Fetch compiled Mathlib dependencies
+        run: |
+          mapfile -t modules < <(sed 's/\r$//' *.lean Daboussi/*.lean | sed -nE 's/^(public )?import (Mathlib(\.[A-Za-z0-9_]+)*)$/\2/p' | sort -u)
+          lake exe cache get "${modules[@]}"
+      - name: Install the Linux sandbox
+        run: sudo apt-get update && sudo apt-get install -y bubblewrap
+      - name: Compare challenge and solution from source
+        run: lake comparator --config comparator.json
