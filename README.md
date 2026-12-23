@@ -91,14 +91,17 @@ lake env lean MainAudit.lean
 lake comparator --config comparator.json
 ```
 
-The comparator configuration allows only the three standard axioms. The
-linked comparator project is included in Lean 4.35 as `lake comparator`;
-its isolated build mode requires Linux and bubblewrap. The local Windows
-exported-proof comparison and kernel replay passed (exit code 0). This run
-uses `--inadvisably-no-sandbox`, and therefore does
-not establish isolation against adversarial build code. See its full log in
-`Verification/comparator.log`. Exports include the configured theorem,
-permitted axioms, and the bundled comparator's primitive targets.
+**Comparator passed** for `Daboussi.mobius_summatory_limit` (exit code 0).
+The [run log](Verification/comparator.log) records acceptance by Lean's
+default kernel. All 44 Lean files, the [Comparator configuration](comparator.json),
+the toolchain pin, the Lake file and the dependency manifest match the
+[recorded hashes](Verification/source-hashes.json). The metadata file
+`formalization.yaml` has since changed.
+
+The Windows run compared [exports](Verification/export-hashes.json) with
+`--inadvisably-no-sandbox`. It checked the proof against the three standard
+axioms without isolating the build. For a sandboxed source check, run
+the command above on Linux with Bubblewrap installed.
 
 `verify-local.ps1` compiles every source module in dependency order against
 an existing pinned mathlib cache and saves logs in `Verification`. It audits
